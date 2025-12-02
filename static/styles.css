@@ -1,0 +1,95 @@
+/* Container */
+.yelp-container {
+  padding: 15px;
+  min-height: 100vh;
+  color: white;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Title */
+.yelp-title {
+  font-size: 32px;
+  font-weight: bold;
+  margin-bottom: 24px;
+}
+
+/* Grid layout */
+.yelp-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 24px;
+}
+
+@media (min-width: 768px) {
+  .yelp-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+/* Card styles */
+.yelp-card {
+  padding: 20px;
+  border-radius: 12px;
+  border: 2px solid #333;
+  box-shadow: 0 0 12px rgba(255, 255, 255, 0.05);
+}
+
+/* Business name */
+.yelp-name {
+  font-size: 24px;
+  margin-bottom: 8px;
+}
+
+/* Address / rating / categories */
+.yelp-address {
+  color: #ccc;
+  margin-bottom: 4px;
+}
+
+.yelp-rating {
+  font-weight: bold;
+  color: #f5d76e;
+}
+
+.yelp-categories {
+  margin-top: 8px;
+  font-size: 14px;
+  color: #bbb;
+}
+
+/* Sections */
+.yelp-section {
+  margin-top: 16px;
+}
+
+.yelp-section-title {
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 4px;
+}
+
+.yelp-list {
+  font-size: 14px;
+  color: #ddd;
+  line-height: 1.4;
+}
+
+/* Attributes scroll area */
+.scrollable {
+  max-height: 150px;
+  overflow-y: auto;
+  padding-right: 8px;
+}
+
+.scrollable::-webkit-scrollbar {
+  width: 6px;
+}
+
+.scrollable::-webkit-scrollbar-thumb {
+  background-color: #444;
+  border-radius: 4px;
+}
+
+.scrollable::-webkit-scrollbar-track {
+  background: #222;
+}
